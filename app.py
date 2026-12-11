@@ -19,4 +19,17 @@ prompt = int(input("what is your age"))
 age = 17
 print("my age is " + str(age))
 print(f"my age is {age}")
-# type conversion is when we convert one type to another
+# type conversion is when we convert one type to another\
+
+#Boolean types. true or false.
+sunnyoutside = True
+ClassInSession = True
+prompt1 = input("is class in session")
+prompt2 = input("Is it sunny outside")
+print(f"class is in session {ClassInSession}")
+print(f"sunny outside? {sunnyoutside}")
+
+#float input
+prompt3 = input("what is the price of Bulls Tickets?")
+BullsTickets= 300.00
+print(f"the price of Bulls Tickets{BullsTickets}")
